@@ -1,0 +1,247 @@
+/* ================================
+   THEME VARIABLES
+================================ */
+:root {
+    --primary: #0f172a;      /* Header / Footer */
+    --secondary: #2563eb;    /* Buttons */
+    --background: #f8fafc;   /* Page background */
+    --card: #ffffff;        /* Cards */
+    --text: #020617;
+    --muted: #64748b;
+    --success: #22c55e;
+    --danger: #ef4444;
+}
+
+/* ================================
+   RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================================
+   HEADER
+================================ */
+header {
+    background: var(--primary);
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    position: relative;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+/* Cart counter badge */
+.cart-badge {
+    background: var(--danger);
+    color: white;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: -8px;
+    right: -12px;
+}
+
+/* ================================
+   MAIN
+================================ */
+main {
+    flex: 1;
+    padding: 40px;
+}
+
+.page-title {
+    margin-bottom: 20px;
+}
+
+/* ================================
+   HOME PAGE
+================================ */
+.home {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.home h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.home p {
+    font-size: 18px;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+.home button {
+    padding: 12px 26px;
+    background: var(--secondary);
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.home button:hover {
+    background: #1d4ed8;
+}
+
+/* ================================
+   PRODUCTS GRID
+================================ */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Product Card */
+.product-card {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 16px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-card h4 {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 8px;
+    height: 36px;
+    overflow: hidden;
+}
+
+.product-card p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-card button {
+    margin-top: auto;
+    background: var(--secondary);
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: #1d4ed8;
+}
+
+/* ================================
+   CART PAGE
+================================ */
+.cart-container {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 720px;
+    margin: auto;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.cart-item span {
+    font-size: 15px;
+}
+
+.cart-item button {
+    background: var(--danger);
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cart-item button:hover {
+    opacity: 0.9;
+}
+
+.empty-cart {
+    text-align: center;
+    color: var(--muted);
+    padding: 40px;
+    font-size: 18px;
+}
+
+/* ================================
+   POPUP
+================================ */
+.popup {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: var(--success);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    opacity: 0;
+    transition: 0.3s ease;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.popup.show {
+    opacity: 1;
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer {
+    background: var(--primary);
+    color: #cbd5f5;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
